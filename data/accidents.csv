@@ -1,0 +1,16 @@
+district,latitude,longitude,date,time,vehicle_type,weather,road_condition,severity,casualties
+Colombo,6.9271,79.8612,2025-01-05,18:30,Bus,Rainy,Wet,High,4
+Colombo,6.921,79.85,2025-01-07,22:15,Motorbike,Clear,Dry,High,2
+Gampaha,7.0873,79.999,2025-01-08,17:45,Car,Rainy,Wet,Medium,1
+Kandy,7.2906,80.6337,2025-01-10,08:20,Three Wheeler,Foggy,Slippery,Medium,3
+Kurunegala,7.4863,80.3647,2025-01-11,20:10,Lorry,Clear,Dry,High,5
+Galle,6.0535,80.221,2025-01-13,14:00,Bus,Clear,Dry,Medium,2
+Anuradhapura,8.3114,80.4037,2025-01-15,19:40,Motorbike,Rainy,Wet,High,4
+Ratnapura,6.7056,80.3847,2025-01-16,09:15,Van,Foggy,Slippery,Low,1
+Matara,5.9549,80.555,2025-01-18,11:50,Car,Clear,Dry,Low,1
+Kandy,7.28,80.62,2025-01-20,21:10,Bus,Rainy,Wet,High,6
+Colombo,6.93,79.87,2025-01-22,07:40,Motorbike,Clear,Dry,Medium,2
+Gampaha,7.1,80.01,2025-01-24,23:20,Car,Rainy,Wet,High,3
+Galle,6.04,80.21,2025-01-26,16:15,Three Wheeler,Clear,Dry,Low,1
+Kurunegala,7.5,80.35,2025-01-27,18:00,Lorry,Foggy,Slippery,Medium,2
+Anuradhapura,8.32,80.41,2025-01-29,05:50,Bus,Rainy,Wet,High,7
